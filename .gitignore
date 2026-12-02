@@ -38,3 +38,8 @@ Thumbs.db
 .idea/
 .vscode/
 *.iml
+
+# ===== YOLO 运行产物（勿提交）=====
+*.pt
+result.jpg
+runs/

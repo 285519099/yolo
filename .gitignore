@@ -1,0 +1,40 @@
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+build/
+target/
+out/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== Java / Spring Boot =====
+*.class
+*.jar
+*.war
+
+# ===== 环境与密钥（勿提交）=====
+.env
+.env.*
+*.local
+application-local.yml
+application-local.yaml
+
+# ===== 日志与临时文件 =====
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
